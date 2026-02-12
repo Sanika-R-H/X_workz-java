@@ -1,14 +1,41 @@
-class Refrigerator{
-	static boolean isConnected;
-	static boolean onOrOff(){
-	if(isConnected == false){
-	isConnected=true;
-	System.out.println("The Refrigerator is turned on");
+class Refrigerator {
+	public static String brandName() {
+		return "LG";
 	}
-	else if(isConnected == true){
-	isConnected=false;
-	System.out.println("The Refrigerator is turned off");
+
+	public static String capacity() {
+		return "260 Litres";
 	}
-	return isConnected;
+
+	public static String energyRating() {
+		return "3 Star";
 	}
+
+	public static String type() {
+		return "Double Door";
 	}
+
+	public static String colour() {
+		return "Silver";
+	}
+
+	public static String compressor() {
+		return "Smart Inverter";
+	}
+
+	public static String originCountry() {
+		return "India";
+	}
+
+	public static int price() {
+		return 28999;
+	}
+
+	public static String warranty() {
+		return "1 Year";
+	}
+
+	public static String material() {
+		return "Steel";
+	}
+}
