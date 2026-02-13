@@ -1,41 +1,50 @@
-class TV {
-	public static int price() {
-		return 47990;
+class TV{
+	static boolean isDisplayOn;
+	static int currentVolume;
+	static int maxVolume = 10;
+	static int minVolume;
+	
+	static boolean onOrOff(){
+		if(isDisplayOn == false){
+			isDisplayOn = true;
+			System.out.println("The TV is on");
+		}
+		else{
+			isDisplayOn = false;
+			System.out.println("The TV is off");
+		}
+		return isDisplayOn;
 	}
-
-	public static String brandName() {
-		return "Samsung";
+	
+	static void volumeUp(){
+		System.out.println("Increase Volume invoked...");
+		if(isDisplayOn == true){
+			if(currentVolume < maxVolume){
+				currentVolume = currentVolume + 1;
+				System.out.println("The current volume is "+currentVolume);
+			}
+			else{
+				System.out.println("The volume is already maxed out");
+			}
+		}
+		else{
+			System.out.println("The TV is turned off, please turn it on");
+		}
 	}
-
-	public static int modelYear() {
-		return 2025;
-	}
-
-	public static String modelNumber() {
-		return "QA55QEF1AULXL";
-	}
-
-	public static String displayType() {
-		return "QLED";
-	}
-
-	public static String resolution() {
-		return "4K";
-	}
-
-	public static String hdrFormat() {
-		return "HDR10+";
-	}
-
-	public static String originCountry() {
-		return "India";
-	}
-
-	public static String itemType() {
-		return "QLED Smart TV";
-	}
-
-	public static String warranty() {
-		return "1 Year";
+	
+	static void volumeDown(){
+		System.out.println("Decrease Volume invoked...");
+		if(isDisplayOn == true){
+			if(currentVolume > minVolume){
+				currentVolume = currentVolume - 1;
+				System.out.println("The current volume is "+currentVolume);
+			}
+			else{
+				System.out.println("The volume is already 0");
+			}
+		}
+		else{
+			System.out.println("The TV is turned off, please turn it on");
+		}
 	}
 }
