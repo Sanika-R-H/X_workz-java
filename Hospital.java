@@ -1,10 +1,9 @@
-class Hospital{
-	String hospitalName;
-	Doctor doctor;
+class Hospital {
+    Hospital() {
+        System.out.println("Hospital is created");
+    }
 
-public void getHospitalDetails(){
-	System.out.println("------------------------");
-	System.out.println("The Hospital Name is :"+hospitalName);
-	this.doctor.getDoctorDetails();
-}
+    public void treat() {
+        System.out.println("Hospital is treating patients");
+    }
 }

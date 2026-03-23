@@ -1,12 +1,9 @@
-class Library{
+class Library {
+    Library() {
+        System.out.println("Library is created");
+    }
 
-	String libName;
-	Book book;
-	
-	public void getLibraryDetails(){
-	System.out.println("Name of the Library " +libName);
-	System.out.println("Fetching Book Details");
-	this.book.getBookDetails();
-	}
-
+    public void issueBook() {
+        System.out.println("Book is issued");
+    }
 }

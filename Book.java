@@ -1,11 +1,9 @@
 class Book {
+    Book() {
+        System.out.println("Book is created");
+    }
 
-int bookId ;
-String bookName;
-public void getBookDetails(){
-		System.out.println("The Book Id:"+bookId);
-		System.out.println("The Book Name:"+bookName);
-
-	}
-
+    public void read() {
+        System.out.println("Book is being read");
+    }
 }
